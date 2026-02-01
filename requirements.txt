@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+openpyxl
+scikit-learn
+statsmodels
+jupyter
+nbconvert
